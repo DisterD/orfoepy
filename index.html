@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Орфоэпия — тесты и викторины</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <aside class="sidebar">
+      <h2>Задания</h2>
+      <ul>
+        <li><button onclick="loadTask(1)" id="btn1" class="active">Задание 1</button></li>
+        <li><button onclick="loadTask(2)" id="btn2">Задание 2</button></li>
+        <li><button onclick="loadTask(3)" id="btn3">Задание 3</button></li>
+        <li><button onclick="loadTask(4)" id="btn4">Задание 4</button></li>
+        <li><button onclick="loadTask(5)" id="btn5">Задание 5</button></li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <div id="main-container" class="container">
+        <h1>Орфоэпические тесты</h1>
+        <p>Выберите задание слева, чтобы начать.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
